@@ -1,3 +1,13 @@
+Availability:
+- ✅ : method is available for the test file (first ensemble of historical or piControl)
+- ❌ : method is not available for the test file
+- 🟠 : method is not available despite all required files are present (see error)
+
+Halo:
+- Classification of size of the mismatch between methods
+- none < shadow < yes < double (representatives of each category can be found in the example plot under section Halos)
+
+
 |Model            |sia_direct|sia_areacell|sia_cdo|Halo  |ERROR                                 |Model Center       |
 |-----------------|----------|------------|-------|------|--------------------------------------|-------------------|
 |ACCESS-CM2       |  ✅  |  ✅  |  ✅  |      |                                      |CSIRO-ARCCSS       |
