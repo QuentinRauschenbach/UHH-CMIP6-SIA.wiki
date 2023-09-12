@@ -1,5 +1,3 @@
-# List of downgraded models
-
 | model | origin method | target method | max error for test file* NH| SH |
 | --- | --- | --- | --- | --- |
 | ACCESS-ESM1-5 | direct | areacell | 4.375e-04 | 2.034e-03 |
