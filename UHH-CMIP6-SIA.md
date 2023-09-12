@@ -9,7 +9,7 @@
 
 ---
 
-## 1. Experiments
+## 1. Experiments & Models
 
 The processing chain covers the following CMIP6 Experiments:
 
@@ -59,12 +59,12 @@ For example, sometimes `siarean/s` is only provided for the first ensemble membe
 However, we want one consistent method for each model (Southern and Northern Hemisphere treated separately):
 In order to achieve this we follow the following procedure:
 
-- If there is only a small minority of ensembles in a different method, we delete those ensembles, but only if this does not cause a whole experiment to get deleted.
-- If we cannot use the previous step, we "downgrade" the whole model to the next fully available method. THe list of downgraded models can be found [here](UHH-CMIP6-SIA/Downgraded Models).
+- If there is only a small minority of ensembles in a different method, we delete those ensembles, but only if this does not cause a whole experiment to get deleted. A list of deleted model runs can be found [here](UHH-CMIP6-SIA/Deleted Runs)
+- If we cannot use the previous step, we "downgrade" the whole model to the next fully available method. A list of downgraded models can be found [here](UHH-CMIP6-SIA/Downgraded Models).
 
 ### 2.2.1. Special Case 1a: Halo Models with different methods
 
-Some models would suffer from downgrading since the methods are too different. To eliminate unrealistic values we have to delete all the ensembles with a different method even if this causes a whole experiment to be deleted. This had to be done for the two [NorESM2](https://www.notion.so/NorESM2-e5780d2c507c4e5dbe1d3b1f85f226b9?pvs=21) models. 
+Some models would suffer from downgrading since the methods are too different. To eliminate unrealistic values we have to delete all the ensembles with a different method even if this causes a whole experiment to be deleted. This had to be done for the two [NorESM2](UHH-CMIP6-SIA/NorESM2) models. 
 
 ## 3. Models
 
@@ -95,17 +95,3 @@ Some models would suffer from downgrading since the methods are too different. T
 |  | ssp245 | r2i1p1f1 | cdo | NH |  |
 | NorESM2-LM | piControl | r1i1p1f1 | cdo | NH | deletes piControl completely |
 | NorESM2* | all | all | all | SH | see Special Case 1a |
-
-## List of downgraded models
-
-| model | origin method | target method | max error for test file* NH| SH |
-| --- | --- | --- | --- | --- |
-| ACCESS-ESM1-5 | direct | areacell | 4.375e-04 | 2.034e-03 |
-| CESM2 | direct | areacell | 1.969e-06 | 2.236e-06 |
-| CIESM | direct | areacell | 6.755e-05 | 1.787e-06 |
-| CNRM-CM6-1 | direct | areacell | 3.491e-01 | 1.499e-01 |
-| CNRM-CM6-1-HR | direct | areacell | 9.062e-07 | 1.012e-06 |
-| CNRM-ESM2-1 | direct | areacell | 3.491e-01 | 1.270e-01 |
-| MIROC-ES2L | areacell | cdo | 4.318e-03 | 4.318e-03 |
-
-*first ensemble member of historical
