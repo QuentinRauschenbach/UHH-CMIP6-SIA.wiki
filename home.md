@@ -62,7 +62,7 @@ However, we want one consistent method for each model (Southern and Northern Hem
 In order to achieve this we follow the following procedure:
 
 - If there is only a small minority of ensembles in a different method, we delete those ensembles, but only if this does not cause a whole experiment to get deleted.
-- If we cannot use the previous step, we "downgrade" the whole model to the next fully available method.
+- If we cannot use the previous step, we "downgrade" the whole model to the next fully available method. THe list of downgraded models can be found [here](Downgraded Models).
 
 ### 2.2.1. Special Case 1a: Halo Models with different methods
 
