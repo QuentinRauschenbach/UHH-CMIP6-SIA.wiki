@@ -2,10 +2,10 @@
 
 > *A short summary of processing CMIP6 sea ice area (SIA) and the decisions made.*
 > 
+| ![SneakPeak](uploads/f39889f9c2003463bfda9f13113c0ce1/SneakPeak.png) | 
+|:--:| 
+| *Sneak preview of the first two ensembles of MPI-ESM1-2-LR* |
 
-![Sneak preview of the first two ensembles of MPI-ESM1-2-LR](UHH-CMIP6-SIA%202f5e9f7dc3a8429aa05db24341e0307d/SneakPeak.png)
-
-Sneak preview of the first two ensembles of MPI-ESM1-2-LR
 
 **Table of Contents**
 
@@ -38,9 +38,11 @@ There are three different ways to get SIA from CMIP6 models:
 
 SIA is processed in the indicated priority: We first pick sia_direct and if this is not available sia_areacell then sia_cdo.
 
-![by Lena Nicola](UHH-CMIP6-SIA%202f5e9f7dc3a8429aa05db24341e0307d/gridarea_pic_wiki.png)
+| ![gridarea_pic_wiki](uploads/91ad373a0a83d9c50996da6fb940a33c/gridarea_pic_wiki.png) | 
+|:--:| 
+| *by Lena Nicola* |
 
-by Lena Nicola
+
 
 ### 2.1. “Halos”
 
@@ -98,8 +100,7 @@ Some models would suffer from downgrading since the methods are too different. T
 
 ## List of downgraded models
 
-| model | origin method | target method | max error for test file* |
-| |  |  | NH | SH |
+| model | origin method | target method | max error for test file* NH| SH |
 | --- | --- | --- | --- | --- |
 | ACCESS-ESM1-5 | direct | areacell | 4.375e-04 | 2.034e-03 |
 | CESM2 | direct | areacell | 1.969e-06 | 2.236e-06 |
