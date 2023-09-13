@@ -66,14 +66,14 @@ In order to achieve this we follow the following procedure:
 
 ### 2.2.1. Special Case 1a: Halo Models with different methods
 
-Some models would suffer from downgrading since the methods are too different. To eliminate unrealistic values we have to delete all the ensembles with a different method even if this causes a whole experiment to be deleted. This had to be done for the two [NorESM2](UHH-CMIP6-SIA/NorESM2) models. 
+Some models would suffer from downgrading since the methods are too different. To eliminate unrealistic values we have to delete all the ensembles with a different method even if this causes a whole experiment to be deleted. This had to be done for the two [NorESM2](home/NorESM2) models. 
 
 ## 3. Models
 
 [List of Models](home/list-of-models)
 [List of Models](https://www.notion.so/c31ec24a9dfa46ee97ee387e7d701029?pvs=21)
 
-[NorESM2](https://www.notion.so/NorESM2-e5780d2c507c4e5dbe1d3b1f85f226b9?pvs=21)
+
 
 ## 4. Processing Chain & Code
 
