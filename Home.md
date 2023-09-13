@@ -33,15 +33,14 @@ The processing chain covers the following CMIP6 Experiments:
 There are three different ways to get SIA from CMIP6 models:
 
 1. **sia_direct**: SIA provided by the model itself as `siarean` or `siareas`
-2. **sia_areacell**: Sea ice concentration (SIC) `siconc` or `siconca` multiplied with a grid-area-file provided by the model as `areacello/a`
+2. **sia_areacell**: Sea ice concentration (SIC) `siconc` or `siconca` multiplied with a grid-area-file provided by the model as `areacello/a
 3. **sia_cdo**: SIC `siconc/a` multiplied with a grid-area-file calculated via [CDO](https://code.mpimet.mpg.de/projects/cdo/)
 
 SIA is processed in the indicated priority: We first pick sia_direct and if this is not available sia_areacell then sia_cdo.
 
-| ![gridarea_pic_wiki](uploads/91ad373a0a83d9c50996da6fb940a33c/gridarea_pic_wiki.png) | 
+| <img src="uploads/60cdc89e220f53dd92e9109a39411909/methods.png" alt="methods" width="500"  class="center"/> | 
 |:--:| 
 | *by Lena Nicola* |
-
 
 
 ### 2.1. “Halos”
@@ -61,7 +60,7 @@ For example, sometimes `siarean/s` is only provided for the first ensemble membe
 However, we want one consistent method for each model (Southern and Northern Hemisphere treated separately):
 In order to achieve this we follow the following procedure:
 
-- If there is only a small minority of ensembles in a different method, we delete those ensembles, but only if this does not cause a whole experiment to get deleted. A list of deleted model runs can be found [here](home/Deleted Runs)
+- If there is only a small minority of ensembles in a different method, we delete those ensembles, but only if this does not cause a whole experiment to get deleted. A list of deleted model runs can be found [here](home/Deleted Runs).
 - If we cannot use the previous step, we "downgrade" the whole model to the next fully available method. A list of downgraded models can be found [here](home/Downgraded Models).
 
 ### 2.2.1. Special Case 1a: Halo Models with different methods
@@ -71,7 +70,7 @@ Some models would suffer from downgrading since the methods are too different. T
 ## 3. Models
 
 [List of Models](home/list-of-models)
-[List of Models](https://www.notion.so/c31ec24a9dfa46ee97ee387e7d701029?pvs=21)
+
 
 
 
