@@ -2,12 +2,9 @@
 
 > *A short summary of processing CMIP6 sea ice area (SIA) and the decisions made.*
 > 
-| ![SneakPeak](uploads/f39889f9c2003463bfda9f13113c0ce1/SneakPeak.png) | 
+| <img src="uploads/f39889f9c2003463bfda9f13113c0ce1/SneakPeak.png" alt="SneakPeak" width="800"  class="center"/> | 
 |:--:| 
 | *Sneak preview of the first two ensembles of MPI-ESM1-2-LR* |
-
-
-**Table of Contents**
 
 ---
 
@@ -25,6 +22,8 @@ The processing chain covers the following CMIP6 Experiments:
     - SSP3-7.0
     - SSP4-6.0
     - SSP5-8.5
+
+Check out [List of Models](Home/list-of-models) for an overview over all models.
 
 ---
 
@@ -67,14 +66,8 @@ In order to achieve this we follow the following procedure:
 
 Some models would suffer from downgrading since the methods are too different. To eliminate unrealistic values we have to delete all the ensembles with a different method even if this causes a whole experiment to be deleted. This had to be done for the two [NorESM2](Home/NorESM2) models. 
 
-## 3. Models
 
-[List of Models](Home/list-of-models)
-
-
-
-
-## 4. Processing Chain & Code
+## 3. Processing Chain & Code
 
 *work in progress*
 
