@@ -70,7 +70,7 @@ Some models would suffer from downgrading since the methods are too different. T
 
 ## 3. Models
 
-[List of Models](list-of-models)
+[List of Models](home/list-of-models)
 [List of Models](https://www.notion.so/c31ec24a9dfa46ee97ee387e7d701029?pvs=21)
 
 [NorESM2](https://www.notion.so/NorESM2-e5780d2c507c4e5dbe1d3b1f85f226b9?pvs=21)
