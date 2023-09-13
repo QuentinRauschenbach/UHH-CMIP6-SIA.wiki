@@ -1,3 +1,5 @@
+# UHH-CMIP6-SIA
+
 > *A short summary of processing CMIP6 sea ice area (SIA) and the decisions made.*
 > 
 | ![SneakPeak](uploads/f39889f9c2003463bfda9f13113c0ce1/SneakPeak.png) | 
