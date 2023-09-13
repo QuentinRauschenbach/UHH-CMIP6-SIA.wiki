@@ -33,14 +33,14 @@ The processing chain covers the following CMIP6 Experiments:
 There are three different ways to get SIA from CMIP6 models:
 
 1. **sia_direct**: SIA provided by the model itself as `siarean` or `siareas`
-2. **sia_areacell**: Sea ice concentration (SIC) `siconc` or `siconca` multiplied with a grid-area-file provided by the model as `areacello/a
+2. **sia_areacell**: Sea ice concentration (SIC) `siconc` or `siconca` multiplied with a grid-area-file provided by the model as `areacello/a`
 3. **sia_cdo**: SIC `siconc/a` multiplied with a grid-area-file calculated via [CDO](https://code.mpimet.mpg.de/projects/cdo/)
 
 SIA is processed in the indicated priority: We first pick sia_direct and if this is not available sia_areacell then sia_cdo.
 
 | <img src="uploads/60cdc89e220f53dd92e9109a39411909/methods.png" alt="methods" width="500"  class="center"/> | 
 |:--:| 
-| *by Lena Nicola* |
+| *Method priority* |
 
 
 ### 2.1. “Halos”
