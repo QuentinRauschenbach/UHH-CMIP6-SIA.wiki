@@ -60,12 +60,12 @@ For example, sometimes `siarean/s` is only provided for the first ensemble membe
 However, we want one consistent method for each model (Southern and Northern Hemisphere treated separately):
 In order to achieve this we follow the following procedure:
 
-- If there is only a small minority of ensembles in a different method, we delete those ensembles, but only if this does not cause a whole experiment to get deleted. A list of deleted model runs can be found [here](home/Deleted Runs).
-- If we cannot use the previous step, we "downgrade" the whole model to the next fully available method. A list of downgraded models can be found [here](home/Downgraded Models).
+- If there is only a small minority of ensembles in a different method, we delete those ensembles, but only if this does not cause a whole experiment to get deleted. A list of deleted model runs can be found [here](Home/Deleted Runs).
+- If we cannot use the previous step, we "downgrade" the whole model to the next fully available method. A list of downgraded models can be found [here](Home/Downgraded Models).
 
 ### 2.2.1. Special Case 1a: Halo Models with different methods
 
-Some models would suffer from downgrading since the methods are too different. To eliminate unrealistic values we have to delete all the ensembles with a different method even if this causes a whole experiment to be deleted. This had to be done for the two [NorESM2](home/NorESM2) models. 
+Some models would suffer from downgrading since the methods are too different. To eliminate unrealistic values we have to delete all the ensembles with a different method even if this causes a whole experiment to be deleted. This had to be done for the two [NorESM2](Home/NorESM2) models. 
 
 ## 3. Models
 
