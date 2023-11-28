@@ -1,6 +1,6 @@
 # Northern Hemisphere
 
-NorESM2 models (NorESM2-LM & NorESM2-MM) show the biggest differences between the available methods (sia_direct and sia_cdo (see [Home](Home)/Priority)).
+NorESM2 models (NorESM2-LM & NorESM2-MM) show the biggest differences between the available methods (sia_direct and sia_cdo (see [Home](Home) 2. Methods & Priority)).
 
 Running the processing code with the priority set for every ensemble member, therefore, produces large differences between ensemble members (Fig. 1). Since calculating SIA with cdo produces unrealistic values that don’t match the given sea ice concentration (Fig. 2), we decide to delete all NorESM2 cdo runs as they also can’t be downgraded to any other method.
 
