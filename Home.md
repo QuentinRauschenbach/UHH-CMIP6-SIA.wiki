@@ -46,9 +46,9 @@ SIA is processed in the indicated priority: We first pick sia_direct and if this
 
 We find that the three methods do not always produce the same values. For the majority of the models the difference is neglectably small while for others we find differences up to 200% and more.
 
-| <img src="uploads/99b253ca725b7e33cb71d7e1dec78214/Halos.png" alt="methods" width="500"  class="center"/> | 
+| <img src="uploads/99b253ca725b7e33cb71d7e1dec78214/Halos.png" alt="methods" width="700"  class="center"/> | 
 |:--:|
-| *Example Plots* |
+| *Exampled for different "halo" types* |
     
 
 ### 2.2. Special Case 1: Different Methods
