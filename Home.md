@@ -71,7 +71,11 @@ Some models would suffer from downgrading since the methods are too different. T
 The different notebooks in the structure of the processing routine:
 
 ![Flowchart-Cr-SIA](uploads/0bbe0ac164a01e548aa5831df8b167fc/Flowchart-Cr-SIA.png)
-\\  
+\
+\ 
+/ 
+//
+  
 
 Flowchart of the main processing script (Create_SIA_UHH-CMIP6.ipynb):
 ![Main-Code](uploads/4c0f1d0d704c5525387f03595a43ee3b/Main-Code.png)
